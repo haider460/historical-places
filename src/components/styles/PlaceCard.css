@@ -1,0 +1,40 @@
+/* src/components/PlaceCard.css */
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.thumb img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+.body {
+  padding: 12px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title { margin: 0; font-size: 1.05rem; }
+.title a { color: var(--text); text-decoration: none; }
+.badge {
+  background: rgba(46, 204, 113, .15);
+  border: 1px solid rgba(46, 204, 113, .35);
+  color: #2ecc71;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: .75rem;
+}
+.meta { color: var(--muted); font-size: .9rem; }
+.desc { color: #cfe1f7; font-size: .92rem; line-height: 1.35rem; }
+.actions { display: flex; gap: 10px; }
